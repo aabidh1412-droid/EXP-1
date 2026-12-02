@@ -1,7 +1,10 @@
 # EXP-1 
 Name:P.Aabidh Mohamed
+
 Ref no:2600940
+
 Slot:260DJ121
+
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
