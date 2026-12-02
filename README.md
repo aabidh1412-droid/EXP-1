@@ -1,11 +1,10 @@
-# EXP-1 
-Name:P.Aabidh Mohamed
-
-Ref no:2600940
-
-Slot:260DJ121
-
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
+
+| **Name:P.Aabidh Mohamed** | | **Reg. No.:26002940** | |
+|---|---|---|---|
+| **Date:2/12/2026** | | **Batch / Section:260DJ121** | |
+
+---
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
 b.   To verify Kirchhoff’s Current Law (KCL) for the given circuits.
