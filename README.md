@@ -49,24 +49,26 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
- <img width="1374" height="644" alt="Screenshot 2026-05-18 090745" src="https://github.com/user-attachments/assets/d558c440-1474-456b-8041-68f522796ec4" />
+<img width="1098" height="1080" alt="image" src="https://github.com/user-attachments/assets/6773f21f-4fbe-4f85-b8b5-8c79cf9110c0" />
+
 
 
 
 b.  KCL:
- <img width="1433" height="712" alt="Screenshot 2026-05-18 091844" src="https://github.com/user-attachments/assets/78eb2832-a4be-48b3-bc89-090cdc46d744" />
+<img width="968" height="1058" alt="image" src="https://github.com/user-attachments/assets/f1ad9e77-d7d8-4254-9488-db675ca10a76" />
+
 
 
 Calculation:
 
 a.   KVL:
- <img width="1390" height="1600" alt="EXP 1 CALC KVL" src="https://github.com/user-attachments/assets/ef16c37c-8cc4-42cd-aa80-0a0aeb331d3c" />
+  <img width="1280" height="1232" alt="image" src="https://github.com/user-attachments/assets/191fa4d4-34bb-4cf4-946a-56bf0af0fcd1" />
 
 
 
 b.  KCL:
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/52a41718-b487-4c87-bb3b-e3040f0f097b" />
 
-<img width="900" height="1600" alt="EXP 1 CALC KCL" src="https://github.com/user-attachments/assets/96db47de-036f-4b77-801d-fd6d794be3d8" />
 
 
 
@@ -74,13 +76,15 @@ Tabulation:
 
 a.   KVL:
  
-<img width="1182" height="619" alt="Screenshot 2026-05-18 135310" src="https://github.com/user-attachments/assets/fd86f80b-f9b6-4f09-996e-ed3c7b5f2638" />
+<img width="1280" height="407" alt="image" src="https://github.com/user-attachments/assets/de869296-f2d6-4452-abc4-a3ad6a8ea431" />
+
 
 
 
 b.  KCL:
 
-<img width="926" height="484" alt="Screenshot 2026-05-18 135321" src="https://github.com/user-attachments/assets/059d3ecc-6f6a-4112-8ce2-4a9a25217bf3" />
+<img width="1280" height="349" alt="image" src="https://github.com/user-attachments/assets/43bc868b-6226-45bd-8918-c766020be0f2" />
+
 
 
 
